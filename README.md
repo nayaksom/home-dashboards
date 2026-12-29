@@ -62,3 +62,5 @@ The phone keeps its own warm look: one thumb-friendly column with a dock at the 
 ## Next door
 
 The computer behind all this has its own page: [Home server](https://github.com/nayaksom/home-server).
+
+The room downstairs has one too: [Home theatre](https://github.com/nayaksom/home-theatre).
